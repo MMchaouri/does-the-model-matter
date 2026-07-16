@@ -37,7 +37,7 @@ def load_talkingdata(path: str = "data/talkingdata/train_sample.csv") -> Dataset
 
 
 def load_winequality(path: str = "data/winequality/winequality-red.csv") -> Dataset:
-    df = pd.read_csv(path, sep=";")
+    df = pd.read_csv(path)
     y = df["quality"].astype(float)
     X = df.drop(columns=["quality"])
     return Dataset(X=X, y=y, task_type="regression", feature_names=list(X.columns), name="winequality_red")
