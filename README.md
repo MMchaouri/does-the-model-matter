@@ -9,6 +9,8 @@ chosen so one model has a natural edge:
 | TalkingData AdTracking sample | binary classification (AUC), imbalanced | LightGBM |
 | Red Wine Quality | regression (R^2) | RandomForest |
 
+Couldnt download all three tho. one will do.
+
 ## Setup
 
 1. Kaggle credentials — one of:
@@ -33,4 +35,4 @@ uv run python visualize_refit.py     # feature importance, ROC/PR, predicted-vs-
 uv run pytest
 ```
 
-Tests use synthetic/fixture data — no Kaggle credentials or network needed.
+Tests use synthetic/fixture data - no Kaggle credentials or network needed.
